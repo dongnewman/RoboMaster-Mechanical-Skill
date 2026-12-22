@@ -1,0 +1,4 @@
+interface:
+  display_name: "RoboMaster 机械设计与审图"
+  short_description: "按队内习惯画低成本可编辑零件，支持原生装配、减重与裁判模块布置"
+  default_prompt: "请用 $rm-mechanical-design 按队内习惯处理当前机构，采用轻量流程，改好后在 SOLIDWORKS 中展示。"

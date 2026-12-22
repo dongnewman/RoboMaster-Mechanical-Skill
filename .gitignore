@@ -1,0 +1,24 @@
+# Local workspaces and third-party attachments
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+*.sldprt
+*.sldasm
+*.slddrw
+*.[sS][tT][eE][pP]
+*.[sS][tT][pP]
+*.[pP][dD][fF]
+*.zip
+*.7z
+*.log
+*.tmp
+*.bak
+~$*
+.env*
+*.key
+*.pem
+resources/
+outputs/
+__pycache__/
+.DS_Store
+Thumbs.db

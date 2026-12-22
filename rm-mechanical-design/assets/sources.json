@@ -1,0 +1,234 @@
+[
+  {
+    "file": "Build-2027.pdf",
+    "name": "RoboMaster 2027 机甲大师高校系列赛机器人制作规范手册V1.0.0（20261015）.pdf",
+    "bytes": 18240763,
+    "sha256": "3287fe5f521f8801ce69632032ea17a9c8d8a099091558f58618cd7721154a3c",
+    "source": "https://bbs.robomaster.com/wiki/20204847/1969149",
+    "url": "https://bbs-web-static.robomaster.com/fe96f58dd62543caa97436a233ec3aab1792048283121/RoboMaster%202027%20%E6%9C%BA%E7%94%B2%E5%A4%A7%E5%B8%88%E9%AB%98%E6%A0%A1%E7%B3%BB%E5%88%97%E8%B5%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%88%B6%E4%BD%9C%E8%A7%84%E8%8C%83%E6%89%8B%E5%86%8CV1.0.0%EF%BC%8820261015%EF%BC%89.pdf"
+  },
+  {
+    "file": "Referee-V1.5.pdf",
+    "name": "RoboMaster 裁判系统用户手册V1.5.pdf",
+    "bytes": 4521622,
+    "sha256": "2f11c4dc995989494c3e9aa8be2b01a120efb8f472ab48e8576767ba0939a021",
+    "source": "https://bbs.robomaster.com/wiki/20204847/804679",
+    "url": "https://bbs-web-static.robomaster.com/6c0a36c501f04e2993974c1921fae0181770390320781/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8CV1.5.pdf"
+  },
+  {
+    "file": "manuals/PM02.pdf",
+    "name": "RoboMaster 电源模块 PM02 2020使用说明书.pdf",
+    "bytes": 739767,
+    "sha256": "79872a78bc375e7daa73bb1b62d86805ac272b55e49e6c358720253c7fee15d6",
+    "source": "https://bbs.robomaster.com/wiki/20204847/809902",
+    "url": "https://bbs-web-static.robomaster.com/0863a12fd524467f90628467649f96411761018985887/RoboMaster%20%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%20PM02%202020%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf"
+  },
+  {
+    "file": "cad/PM02.step",
+    "name": "RoboMaster 电源模块 PM02 2020 STEP.STEP",
+    "bytes": 50543005,
+    "sha256": "9e31e0f54b9e9e318880386ada6111c13c96a2985d990f803c5946516934d793",
+    "source": "https://bbs.robomaster.com/wiki/20204847/809902",
+    "url": "https://bbs-web-static.robomaster.com/9ce73a9e5c3c4bcb815cc9ad6f6855f31761018980633/RoboMaster%20%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%20PM02%202020%20STEP.STEP"
+  },
+  {
+    "file": "manuals/AM02-AM12.pdf",
+    "name": "RoboMaster 装甲模块 AM02&AM12 2020 使用说明书.pdf",
+    "bytes": 696340,
+    "sha256": "f9c89979d83c9235f6063fe2d1506d38e062156c7ea5256955f79be8c7d4be58",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811816",
+    "url": "https://bbs-web-static.robomaster.com/70ff834a1366481086af577476921cf41761019131997/RoboMaster%20%E8%A3%85%E7%94%B2%E6%A8%A1%E5%9D%97%20AM02%26AM12%202020%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf"
+  },
+  {
+    "file": "cad/AM02.step",
+    "name": "RoboMaster 装甲模块 AM02 2019.STEP",
+    "bytes": 5476473,
+    "sha256": "dcc2141c6a2928493f9f95ba00eb103ccd15354433f81b03dbba9f58e92e7e49",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811816",
+    "url": "https://bbs-web-static.robomaster.com/be2a04862db54079b0bdfa100f5a963d1761019143407/RoboMaster%20%E8%A3%85%E7%94%B2%E6%A8%A1%E5%9D%97%20AM02%202019.STEP"
+  },
+  {
+    "file": "cad/AM12.step",
+    "name": "RoboMaster 装甲模块 AM12 2019.STEP",
+    "bytes": 4931824,
+    "sha256": "3793c09fd458c0f590ce92e5004016ad3530b3f48176f7c6cc8930b36704ffca",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811817",
+    "url": "https://bbs-web-static.robomaster.com/66d700a688cf4e769b1d35678d63c0481761019186033/RoboMaster%20%E8%A3%85%E7%94%B2%E6%A8%A1%E5%9D%97%20AM12%202019.STEP"
+  },
+  {
+    "file": "cad/AH02-A.step",
+    "name": "RoboMaster 装甲支撑架A型 2019.STEP",
+    "bytes": 537427,
+    "sha256": "6a7c6b9dc7b9ddf14d7ff7e6164aced72c401b5ea3afab2a45064e5f662ca5b8",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811821",
+    "url": "https://bbs-web-static.robomaster.com/3cba0787759f43799e65f1aad6f2612f1758941699123/RoboMaster%20%E8%A3%85%E7%94%B2%E6%94%AF%E6%92%91%E6%9E%B6A%E5%9E%8B%202019.STEP"
+  },
+  {
+    "file": "cad/AH01-B.step",
+    "name": "RoboMaster 装甲支撑架B型 2019.STEP",
+    "bytes": 551068,
+    "sha256": "32a933f3de38d0ce49611b2aa423e3230b8cab85ba781f2efa3ed4c084f6fa84",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811821",
+    "url": "https://bbs-web-static.robomaster.com/7a875ca9d1a64f678fed5d073390bcd41758941638111/RoboMaster%20%E8%A3%85%E7%94%B2%E6%94%AF%E6%92%91%E6%9E%B6B%E5%9E%8B%202019.STEP"
+  },
+  {
+    "file": "manuals/SM01-SM11.pdf",
+    "name": "RoboMaster 测速模块 SM01&SM11 2020 使用说明书.pdf",
+    "bytes": 625440,
+    "sha256": "74caeaefac7e04fcc6dd81cb57512061331ca531e8b4bedc3661f4656848ecf7",
+    "source": "https://bbs.robomaster.com/wiki/20204847/809907",
+    "url": "https://bbs-web-static.robomaster.com/308e27e8bae04ce19cccdcfdc73d82971757053383446/RoboMaster%20%E6%B5%8B%E9%80%9F%E6%A8%A1%E5%9D%97%20SM01%26SM11%202020%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf"
+  },
+  {
+    "file": "cad/SM01.step",
+    "name": "RoboMaster 测速模块 SM01 2019.STEP",
+    "bytes": 11063854,
+    "sha256": "80278dfaa114c9313c8870c66e147d0900554fab3826c7c82bcdb574fe9a92c0",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811827",
+    "url": "https://bbs-web-static.robomaster.com/8b22a4415d104241a4dde7d8a727392d1761019227185/RoboMaster%20%E6%B5%8B%E9%80%9F%E6%A8%A1%E5%9D%97%20SM01%202019.STEP"
+  },
+  {
+    "file": "cad/SM11.step",
+    "name": "RoboMaster 测速模块 SM11 2019.STEP",
+    "bytes": 11584539,
+    "sha256": "05f2384f9d93a1b1333ac694c7321371226b5dfc824364b69edb60080c0b120f",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811828",
+    "url": "https://bbs-web-static.robomaster.com/ce71e2f2e7e54a0089db34545270e7861758942329161/RoboMaster%20%E6%B5%8B%E9%80%9F%E6%A8%A1%E5%9D%97%20SM11%202019.STEP"
+  },
+  {
+    "file": "manuals/VT03-VT13.pdf",
+    "name": "RoboMaster裁判系统相机图传模块VT03&VT13使用说明书.pdf",
+    "bytes": 2346264,
+    "sha256": "a8425236bd756c1abd4929648b07dbf6319e88dbd0f70b8fdab5d8c7e3ea7128",
+    "source": "https://bbs.robomaster.com/wiki/20204847/817329",
+    "url": "https://bbs-web-static.robomaster.com/016acefc9ac04162b18ab0ec9b0dae641762410434922/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97VT03%26VT13%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf"
+  },
+  {
+    "file": "cad/VT03.stp",
+    "name": "RoboMaster裁判系统相机图传模块（发送端）VT03.stp",
+    "bytes": 20205112,
+    "sha256": "b6dde4cc966265db47bd4ce8f5c21bdabe981a98b03c10d714760e3d098de443",
+    "source": "https://bbs.robomaster.com/wiki/20204847/817329",
+    "url": "https://bbs-web-static.robomaster.com/b952bc4d707b45c0a31144b8305e6cb11765867777534/RoboMaster%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%9B%B8%E6%9C%BA%E5%9B%BE%E4%BC%A0%E6%A8%A1%E5%9D%97%EF%BC%88%E5%8F%91%E9%80%81%E7%AB%AF%EF%BC%89VT03.stp"
+  },
+  {
+    "file": "cad/UW01.step",
+    "name": "RoboMaster 定位模块 UW01 2019.STEP",
+    "bytes": 1617134,
+    "sha256": "c6f0963ce0a6526b85423a97ca4f4f22938b27ef82ed635210116968ce355e1a",
+    "source": "https://bbs.robomaster.com/wiki/20204847/809915",
+    "url": "https://bbs-web-static.robomaster.com/080d7bb068814603b639005fdc92dd0a1757055896446/RoboMaster%20%E5%AE%9A%E4%BD%8D%E6%A8%A1%E5%9D%97%20UW01%202019.STEP"
+  },
+  {
+    "file": "cad/UWB-bracket.prt",
+    "name": "UWB安装支架.prt",
+    "bytes": 582117,
+    "sha256": "fda5ca1ee5a8fc39e3a0d64ba6649868937148e5ddaf359f6991bcbfa75bfffd",
+    "source": "https://bbs.robomaster.com/wiki/20204847/809915",
+    "url": "https://bbs-web-static.robomaster.com/978db20e268b4db5b463851ee86329c21757055910457/UWB%E5%AE%89%E8%A3%85%E6%94%AF%E6%9E%B6.prt"
+  },
+  {
+    "file": "manuals/FI02.pdf",
+    "name": "RoboMaster 场地交互模块 FI02 2020 说明书.pdf",
+    "bytes": 839810,
+    "sha256": "8619b8e8cd23ec19dc878d4bbd019a8138cd272e5818a13c7a3a72e2bd05ba31",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811837",
+    "url": "https://bbs-web-static.robomaster.com/d415f43785264149bcdbba451859b4d41758944248657/RoboMaster%20%E5%9C%BA%E5%9C%B0%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%9D%97%20FI02%202020%20%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf"
+  },
+  {
+    "file": "cad/FI02.step",
+    "name": "RoboMaster 场地交互模块 FI02 2019.STEP",
+    "bytes": 2299080,
+    "sha256": "0193c128177a2b099771366cb64c5f1c42e8407376208cf084a896e220566f9a",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811837",
+    "url": "https://bbs-web-static.robomaster.com/52eb38daac854c839f420b35a6caf4c01758944262045/RoboMaster%20%E5%9C%BA%E5%9C%B0%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%9D%97%20FI02%202019.STEP"
+  },
+  {
+    "file": "manuals/LI01.pdf",
+    "name": "RoboMaster 裁判系统灯条模块说明书（CN&EN）.pdf",
+    "bytes": 545864,
+    "sha256": "69aff625ef47ef53a9fefae4d460034d7387a332d90d0258b7437fa2c247a039",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811452",
+    "url": "https://bbs-web-static.robomaster.com/88b379724f324db78d9bf731998839a81758944511141/RoboMaster%20%E8%A3%81%E5%88%A4%E7%B3%BB%E7%BB%9F%E7%81%AF%E6%9D%A1%E6%A8%A1%E5%9D%97%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88CN%26EN%EF%BC%89.pdf"
+  },
+  {
+    "file": "cad/LI01.step",
+    "name": "RoboMaster 灯条模块 LI01 2020 .STEP",
+    "bytes": 17037696,
+    "sha256": "9305fb57a15454e0e9bf7d6890e04d11bce4ad5eb2be4b2339b155c94568a06f",
+    "source": "https://bbs.robomaster.com/wiki/20204847/811452",
+    "url": "https://bbs-web-static.robomaster.com/26de3706387d419ea73cce941b6fb11f1758944577660/RoboMaster%20%E7%81%AF%E6%9D%A1%E6%A8%A1%E5%9D%97%20LI01%202020%20.STEP"
+  },
+  {
+    "file": "manuals/CM01.pdf",
+    "name": "RoboMaster 超级电容管理模块 CM01 使用说明.pdf",
+    "bytes": 1425691,
+    "sha256": "2b55e30cbad9c46384138ba6e76415b10ff94bd653adbe87cdf679e9825a9fa9",
+    "source": "https://bbs.robomaster.com/wiki/20204847/804781",
+    "url": "https://bbs-web-static.robomaster.com/ed6ca026879443fe85e9696797a513911758944400885/RoboMaster%20%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97%20CM01%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.pdf"
+  },
+  {
+    "file": "cad/CM01.stp",
+    "name": "RoboMaster 超级电容管理模块 CM01.stp",
+    "bytes": 5413505,
+    "sha256": "228bbf35df8d48b10568079f028741436d806ba581d688ae610b9c1d4f06f99e",
+    "source": "https://bbs.robomaster.com/wiki/20204847/804781",
+    "url": "https://bbs-web-static.robomaster.com/d4ac265fda6440d1928f688d9c77c41c1758944407720/RoboMaster%20%E8%B6%85%E7%BA%A7%E7%94%B5%E5%AE%B9%E7%AE%A1%E7%90%86%E6%A8%A1%E5%9D%97%20CM01.stp"
+  },
+  {
+    "file": "manuals/MC02.pdf",
+    "name": "RoboMaster 主控模块 MC02 2019 使用说明书（中英）.pdf",
+    "bytes": 779076,
+    "sha256": "ffc399cd2733281ffafcfa4e476678567dc3f82525e2d3a27879a22698db7963",
+    "source": "https://bbs.robomaster.com/wiki/20204847/804782",
+    "url": "https://bbs-web-static.robomaster.com/8f8bf97cda80448db4840e5be47921de1761018759610/RoboMaster%20%E4%B8%BB%E6%8E%A7%E6%A8%A1%E5%9D%97%20MC02%202019%20%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88%E4%B8%AD%E8%8B%B1%EF%BC%89.pdf"
+  },
+  {
+    "file": "cad/MC02.step",
+    "name": "RoboMaster 主控模块 MC02 2019.STEP",
+    "bytes": 11201813,
+    "sha256": "b19a95a8fec07ccaca94f4cb579bd8274ab11ba113b71cedb865e0c795f970e6",
+    "source": "https://bbs.robomaster.com/wiki/20204847/804782",
+    "url": "https://bbs-web-static.robomaster.com/f4d29b85bd44461eafb3b45c983a5e491761018770093/RoboMaster%20%E4%B8%BB%E6%8E%A7%E6%A8%A1%E5%9D%97%20MC02%202019.STEP"
+  },
+  {
+    "file": "RMUC-2027.pdf",
+    "name": "RoboMaster 2027 机甲大师超级对抗赛比赛规则手册V1.0.0（20261015）.pdf",
+    "bytes": 22455861,
+    "sha256": "9e2eed9295536c6fd547b62d634df1d5e70a2e1e2250e5dff3521d557e5d54be",
+    "source": "https://bbs.robomaster.com/wiki/20204847/1969149",
+    "url": "https://bbs-web-static.robomaster.com/451e5737ba5d4463909a3013456a4e551792055647969/RoboMaster 2027 机甲大师超级对抗赛比赛规则手册V1.0.0（20261015）.pdf"
+  },
+  {
+    "file": "RMUL-2027.pdf",
+    "name": "RoboMaster 2027 机甲大师高校联盟赛比赛规则手册 V1.0.0（20261015）.pdf",
+    "bytes": 13455593,
+    "sha256": "a8fd7b7f6ea5212b9e4dfa590b478827992598d91912ed671653c8bdd9727fd6",
+    "source": "https://bbs.robomaster.com/wiki/20204847/1969150",
+    "url": "https://bbs-web-static.robomaster.com/7d9d3af15fb94e9a9b29589a40dba80c1792049408959/RoboMaster 2027 机甲大师高校联盟赛比赛规则手册 V1.0.0（20261015）.pdf"
+  },
+  {
+    "file": "RMUC-Guide.pdf",
+    "name": "RoboMaster 2027 机甲大师超级对抗赛参赛手册V1.1.0（20261217）.pdf",
+    "bytes": 1184303,
+    "sha256": "78968783f0413f0a92dd8566625254b568bc6af1fe25c03d6d017161a822c8bd",
+    "source": "https://bbs.robomaster.com/wiki/20204847/1969149",
+    "url": "https://bbs-web-static.robomaster.com/7100a691a123420ba7cb9b5545f6da741797492337585/RoboMaster 2027 机甲大师超级对抗赛参赛手册V1.1.0（20261217）.pdf"
+  },
+  {
+    "file": "RMUL-Guide.pdf",
+    "name": "RoboMaster 2027 机甲大师高校联盟赛参赛手册V1.1.0（20261217）.pdf",
+    "bytes": 1131167,
+    "sha256": "328d619ffca0c38d50db4baee6b78e1e53994283d68bf1246dca1de2f74e9908",
+    "source": "https://bbs.robomaster.com/wiki/20204847/1969150",
+    "url": "https://bbs-web-static.robomaster.com/51ab89d1062c41a69fe8a54eefaf6d0c1797496328642/RoboMaster 2027 机甲大师高校联盟赛参赛手册V1.1.0（20261217）.pdf"
+  },
+  {
+    "file": "Protocol-2027.pdf",
+    "name": "RoboMaster 2027 机甲大师高校系列赛通信协议 V1.0.0（20261029）.pdf",
+    "bytes": 3435583,
+    "sha256": "109a5e2a82afd3f253a5ac15aef7bb5e0aa354c6b41e3a6ceca7fed889e619e1",
+    "source": "https://bbs.robomaster.com/wiki/20204847/1969151",
+    "url": "https://bbs-web-static.robomaster.com/3db568c5796b494190475a694f001e841793263540152/RoboMaster 2027 机甲大师高校系列赛通信协议 V1.0.0（20261029）.pdf"
+  }
+]
