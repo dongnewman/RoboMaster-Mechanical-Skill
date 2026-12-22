@@ -22,4 +22,4 @@ Astra大人的图纸的完成度还是非常高的，但是真的要发加工的
 
 # 使用
 
-[下载 ZIP](https://github.com/dongnewman/RoboMaster-Mechanical-Skill/archive/refs/heads/main.zip)后直接丢给你的gpt，然后让他安装这个skill就行。平时使用起来开个high就可以了。当然也不建议没有任何机械能力的人使用否则会降智的。注意自己的额度，别给自己玩干涸了。没有试过在别的agentic或者基模上跑过，当然也不保证每个人的效果不同（万一你的gpt降智了你不炸了吗）。个人建议仅作参考。
+[下载 ZIP](https://github.com/dongnewman/RoboMaster-Mechanical-Skill/archive/refs/heads/main.zip)后直接丢给你的gpt，然后让他安装这个skill就行。平时使用起来开个high就可以了。当然也不建议没有任何机械能力的人使用否则会降智的。注意自己的额度，别给自己玩干涸了。没有试过在别的agentic或者基模上跑过，当然也不保证每个人的效果都很好（万一你的gpt降智了你不炸了吗）。个人建议仅作参考。
