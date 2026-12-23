@@ -22,3 +22,12 @@ outputs/
 __pycache__/
 .DS_Store
 Thumbs.db
+*.[pP][rR][tT]
+
+# Track the bundled snapshot, keep downloaded manuals local
+!/rm-mechanical-design/assets/2027/cad/*.step
+!/rm-mechanical-design/assets/2027/cad/*.stp
+!/rm-mechanical-design/assets/2027/cad/*.prt
+!/rm-mechanical-design/assets/2027/*.pdf
+/rm-mechanical-design/assets/2027/Referee-V1.5.pdf
+!/rm-mechanical-design/assets/2027/manuals/VT03-VT13.pdf
