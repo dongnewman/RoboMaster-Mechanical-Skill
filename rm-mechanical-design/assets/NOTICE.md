@@ -15,7 +15,7 @@
 
 ## 手动补齐说明书
 
-14 个三维文件、6 份赛事文件和 VT03 / VT13 说明书都在仓库中。裁判系统用户手册 V1.5 和另外 7 份模块说明书有单独的转载要求。可按原厂使用条件，从[模型索引](../references/models.md)和[赛季索引](../references/competition.md)单独打开，或在装有 Python 3 的 Windows 电脑上解压后双击 [补齐说明书.cmd](../../补齐说明书.cmd)。也可以在仓库根目录执行以下命令。
+14 个三维文件、6 份赛事文件和 VT03 / VT13 说明书都在仓库中。裁判系统用户手册 V1.5 和另外 7 份模块说明书有单独的转载要求。可按原厂使用条件，从[模型索引](../references/models.md)和[赛季索引](../references/competition.md)单独打开，或在装有 Python 3.8+ 的 Windows 电脑上解压后双击 [补齐说明书.cmd](../../补齐说明书.cmd)。也可以在仓库根目录执行以下命令。
 
     python rm-mechanical-design/scripts/fetch_manuals.py
 
