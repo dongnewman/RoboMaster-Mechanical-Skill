@@ -1,10 +1,10 @@
-# 给AI大人的RM机械失业指南
+# 给AI大人的RM机械指南
 
 起因是电控组觉得机械组工作进度太慢了，磨了两个月没有出图纸，电控组带着最新的GPT-6.3 Astra就冲进去了。效果其实超乎意料的好，比push小登来得快的多，尤其是开上语音输入后的xQc编程法后，画图速度和爽感比push小登爽多了，我们的进度终于不会爆炸了。
 
 这是给 RoboMaster 机械组（并非机械组） 用的 **Codex Skill**。
 
-因为对于实际画图和RM工况来说有很多需要重复强调的东西，比如镂空啊螺丝选择啊之类的问题，懒得反复说浪费token，电控组长就出了一个skill直接出来传播。
+因为对于实际画图和RM工况来说有很多需要重复强调的东西，比如镂空啊螺丝选择啊之类的问题，懒得反复说，电控组长就出了一个skill直接出来传播。
 
  - [快速使用](快速使用.md)
  - [改成你们队的习惯](rm-mechanical-design/references/team.md)
@@ -22,4 +22,4 @@ Astra大人的图纸的完成度还是非常高的，但是真的要发加工的
 
 # 使用
 
-[下载 ZIP](https://github.com/dongnewman/RoboMaster-Mechanical-Skill/archive/refs/heads/main.zip)后直接丢给你的gpt，然后让他安装这个skill就行。平时使用起来开个high就可以了。当然也不建议没有任何机械能力的人使用否则会降智的。注意自己的额度，别给自己玩干涸了。没有试过在别的agentic或者基模上跑过，当然也不保证每个人的效果都很好（万一你的gpt降智了你不炸了吗）。个人建议仅作参考。
+[下载 ZIP](https://github.com/dongnewman/RoboMaster-Mechanical-Skill/archive/refs/heads/main.zip)后直接丢给你的gpt，然后让他安装这个skill就行。平时使用起来开个xhigh就可以了。当然也不建议没有任何机械能力的人使用否则会降智的。注意自己的额度，别给自己玩干涸了。没有试过在别的agentic或者基模上跑过，当然也不保证每个人的效果都很好（万一你的gpt降智了你不炸了吗）。个人建议仅作参考。
